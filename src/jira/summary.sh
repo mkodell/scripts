@@ -248,6 +248,7 @@ echo ""
 echo "Rollovers from previous sprint:"
 echo "$TERMINAL_ROLLOVERS"
 echo "Total Rollover Issues: $ROLLOVER_COUNT"
+echo ""
 
 if [[ "$COMMAND" == "--print" ]]; then
   FORMATTED_START=$(format_date "$START")
